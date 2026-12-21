@@ -4,7 +4,7 @@
 
 <img width="100%" alt="Renato Cortez · Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&height=235&color=0:087F89,48:183D75,100:51358A&text=Renato%20Cortez&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=Full%20Stack%20Developer&descSize=22&descAlignY=60&section=header" />
 
-<img width="82%" alt="Backend · APIs REST · DevOps" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3500&pause=1800&color=38D9F3&center=true&vCenter=true&width=700&height=50&lines=Backend+%7C+APIs+REST+%7C+DevOps" />
+<img width="82%" alt="Desarrollo Full Stack, automatización y soluciones tecnológicas" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=26&duration=3500&pause=1800&color=38D9F3&center=true&vCenter=true&width=700&height=50&lines=Software%20que%20simplifica%20procesos;React%20%2B%20TypeScript%20%2B%20Node.js;Backend%20%7C%20APIs%20REST%20%7C%20DevOps;De%20la%20idea%20al%20despliegue;Docker%20%2B%20PostgreSQL%20%2B%20Linux;Construyendo%20soluciones%20que%20generan%20valor" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Renatooon-111827?style=for-the-badge&logo=github&logoColor=38D9F3)](https://github.com/Renatooon)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Renato_Cortez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renato-cortez-suarez/)
