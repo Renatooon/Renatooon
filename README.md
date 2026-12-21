@@ -8,7 +8,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Renatooon-111827?style=for-the-badge&logo=github&logoColor=38D9F3)](https://github.com/Renatooon)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Renato_Cortez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/renato-cortez-suarez/)
-![Visitas](https://komarev.com/ghpvc/?username=Renatooon&label=VISITAS&color=51358A&style=for-the-badge)
 
 </div>
 
