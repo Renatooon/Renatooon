@@ -82,7 +82,7 @@ Desarrollo de aplicaciones orientadas a cotizaciones, órdenes de trabajo y auto
 ## Arquitectura tecnológica
 
 <div align="center">
-  <img width="100%" alt="Arquitectura Full Stack: Frontend, Backend, bases de datos e infraestructura DevOps" src="./assets/architecture.svg" />
+  <img width="100%" alt="Ecosistema tecnológico: Frontend, Backend, Mobile, DevOps, IA y datos, redes y monitoreo" src="./assets/technology-bento.svg" />
 </div>
 
 ## Actividad en GitHub
