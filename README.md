@@ -84,13 +84,12 @@ Desarrollo de aplicaciones orientadas a cotizaciones, órdenes de trabajo y auto
 <div align="center">
 
 <a href="https://github.com/Renatooon">
-  <img width="48%" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=Renatooon&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=2DD4BF&include_all_commits=true" />
+  <img width="48%" alt="Estadísticas de GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Renatooon&theme=github_dark&title_color=38BDF8&icon_color=2DD4BF&bg_color=0D1117&border_color=0D1117" />
 </a>
 <a href="https://github.com/Renatooon?tab=repositories">
   <img width="48%" alt="Lenguajes de repositorios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renatooon&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=6" />
 </a>
 
-<img width="100%" alt="Gráfica de actividad de GitHub" src="https://github-readme-activity-graph.vercel.app/graph?username=Renatooon&bg_color=0D1117&color=C9D1D9&line=2DD4BF&point=38BDF8&area=true&hide_border=true" />
 
 </div>
 
