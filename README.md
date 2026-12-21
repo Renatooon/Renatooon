@@ -79,6 +79,12 @@ Desarrollo de aplicaciones orientadas a cotizaciones, órdenes de trabajo y auto
 - **Universidad Peruana de Ciencias Aplicadas (UPC)** — Ingeniería de Software · 2025 – Actualidad.
 - **TECSUP** — Diseño y Desarrollo de Software · Titulado, 2025.
 
+## Arquitectura tecnológica
+
+<div align="center">
+  <img width="100%" alt="Arquitectura Full Stack: Frontend, Backend, bases de datos e infraestructura DevOps" src="./assets/architecture.svg" />
+</div>
+
 ## Actividad en GitHub
 
 <div align="center">
