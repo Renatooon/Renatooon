@@ -40,14 +40,9 @@ Mi principal interés es el desarrollo backend, la arquitectura de aplicaciones 
 
 ## Stack tecnológico
 
-| Área | Tecnologías |
-| :--- | :--- |
-| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) |
-| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-233B2C?style=flat-square&logo=nodedotjs&logoColor=84CC16) ![Express](https://img.shields.io/badge/Express-202020?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![REST API](https://img.shields.io/badge/REST_API-087F89?style=flat-square) |
-| **Bases de datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-172B3B?style=flat-square&logo=prisma&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| **Lenguajes** | ![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white) |
-| **Redes** | ![MikroTik](https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white) ![RouterOS](https://img.shields.io/badge/RouterOS-087F89?style=flat-square) |
+<div align="center">
+  <img width="100%" alt="Ecosistema tecnológico: Frontend, Backend, Mobile, DevOps, IA y datos, redes y monitoreo" src="./assets/technology-bento.svg" />
+</div>
 
 ## Proyectos destacados
 
@@ -78,18 +73,6 @@ Desarrollo de aplicaciones orientadas a cotizaciones, órdenes de trabajo y auto
 
 - **Universidad Peruana de Ciencias Aplicadas (UPC)** — Ingeniería de Software · 2025 – Actualidad.
 - **TECSUP** — Diseño y Desarrollo de Software · Titulado, 2025.
-
-## Arquitectura tecnológica
-
-<div align="center">
-  <img width="100%" alt="Ecosistema tecnológico: Frontend, Backend, Mobile, DevOps, IA y datos, redes y monitoreo" src="./assets/technology-bento.svg" />
-</div>
-
-## Actividad en GitHub
-
-<div align="center">
-  <img width="55%" alt="Lenguajes más utilizados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renatooon&layout=compact&theme=github_dark&hide_border=true" />
-</div>
 
 ---
 
