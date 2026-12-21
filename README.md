@@ -82,18 +82,22 @@ Desarrollo de aplicaciones orientadas a cotizaciones, órdenes de trabajo y auto
 ## Actividad en GitHub
 
 <div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Renatooon&show_icons=true&theme=github_dark&hide_border=true" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renatooon&layout=compact&theme=github_dark&hide_border=true" />
-
+  <img width="55%" alt="Lenguajes más utilizados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Renatooon&layout=compact&theme=github_dark&hide_border=true" />
 </div>
 
-### Conectemos
+---
 
-¿Tienes una idea, un proyecto o una oportunidad de colaboración?
+<div align="center">
 
-[**LinkedIn**](https://www.linkedin.com/in/renato-cortez-suarez/) · [**GitHub**](https://github.com/Renatooon)
+<h3 align="center">Conectemos</h3>
+
+<p align="center">¿Tienes una idea, un proyecto o una oportunidad de colaboración?</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/renato-cortez-suarez/"><strong>LinkedIn</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Renatooon"><strong>GitHub</strong></a>
+</p>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&height=12&color=0:07111F,45:123E70,100:087F89&section=footer" />
 
